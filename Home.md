@@ -5,4 +5,6 @@
 
 ## **Resources**
 
-* **[Render Performance With CSS](Increase Your Site’s Performance with Hardware-Accelerated CSS)**
+* [Local Market App](https://github.com/meteor/localmarket)
+* [Render Performance With CSS](http://blog.teamtreehouse.com/increase-your-sites-performance-with-hardware-accelerated-css)
+* [Animations and Transitions in Meteor](http://meteorlife.com/animations-and-transitions-in-meteor/)
