@@ -5,6 +5,7 @@
 
 ###  **Feed**
 * [Comments/Share Modules](https://github.com/AlxSavage/hero-alejandra/wiki/Comments-Share-Modules)
+* [Share/Send To Module](https://github.com/AlxSavage/hero-alejandra/wiki/Share-Send-To-Module)
 
 ###  **Profile**
 * [Following/Followers Modules](https://github.com/AlxSavage/hero-alejandra/wiki/Following-Followers-Modules)
