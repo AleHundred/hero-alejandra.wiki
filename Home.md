@@ -1,7 +1,10 @@
 ## **Component Information**
 
+###  **Feed**
+* [Comments/Share Modules](https://github.com/AlxSavage/hero-alejandra/wiki/Comment-Share-Modules)
+
 ###  **Profile**
-* [Following/Followers Module](https://github.com/AlxSavage/hero-alejandra/wiki/Following-Followers-Modules)
+* [Following/Followers Modules](https://github.com/AlxSavage/hero-alejandra/wiki/Following-Followers-Modules)
 
 ## **Resources**
 
