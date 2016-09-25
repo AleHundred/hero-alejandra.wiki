@@ -1,6 +1,6 @@
 ## General Information
 
-The following/followers tabs have been added to the **Profile** component.
+The following/followers screens have been added to the **Profile** component.
 
 The routes for these screens are:
 `profile/follow/following`
