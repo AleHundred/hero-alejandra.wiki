@@ -10,6 +10,9 @@
 ###  **Profile**
 * [Following/Followers Modules](https://github.com/AlxSavage/hero-alejandra/wiki/Following-Followers-Modules)
 
+###  **Style**
+* [Responsive Queries](https://github.com/AlxSavage/hero-alejandra/wiki/Responsive-Mixins)
+
 ## **Resources**
 
 * [Local Market App](https://github.com/meteor/localmarket)
