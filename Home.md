@@ -10,8 +10,9 @@
 ###  **Profile**
 * [Following/Followers Modules](https://github.com/AlxSavage/hero-alejandra/wiki/Following-Followers-Modules)
 
-###  **Style**
+###  **UI & UX**
 * [Responsive Queries](https://github.com/AlxSavage/hero-alejandra/wiki/Responsive-Mixins)
+* [Velocity.js Documentation](https://atmospherejs.com/velocityjs/velocityjs)
 
 ## **Resources**
 
